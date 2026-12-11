@@ -251,6 +251,12 @@ export SYSTEM_HAS_EFI_OBJCOPY ?= 0
 endif
 endif
 
+ifeq ($(ARCH),loongarch64)
+ifneq ($(call IS_NEW_ENOUGH,$(OBJCOPY_VERSION),2,41),1)
+export SYSTEM_HAS_EFI_OBJCOPY ?= 0
+endif
+endif
+
 ifeq ($(ARCH),ia32)
 ifeq ($(USING_APPLE),1)
 export SYSTEM_HAS_EFI_OBJCOPY ?= 0
