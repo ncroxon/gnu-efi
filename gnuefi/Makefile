@@ -114,7 +114,7 @@ install:
 ifneq (,$(filter $(ARCH),x86_64 ia32))
 	$(INSTALL) -m 644 $(SRCDIR)/elf_$(ARCH)_fbsd_efi.lds $(INSTALLROOT)$(LIBDIR)
 endif
-ifneq (,$(filter $(ARCH),aarch64 riscv64 ia32))
+ifneq (,$(filter $(ARCH),aarch64 riscv64 loongarch64 ia32))
 	$(INSTALL) -m 644 $(SRCDIR)/elf_$(ARCH)_efi_local.lds $(INSTALLROOT)$(LIBDIR)
 endif
 	$(INSTALL) -m 644 $(SRCDIR)/elf_$(ARCH)_efi.lds $(INSTALLROOT)$(LIBDIR)
