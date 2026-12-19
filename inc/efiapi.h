@@ -1061,7 +1061,7 @@ struct _EFI_GCD_MEMORY_SPACE_DESCRIPTOR {
     EFI_GCD_MEMORY_TYPE_T           GcdMemoryType;
     EFI_HANDLE                      ImageHandle;
     EFI_HANDLE                      DeviceHandle;
-} __attribute__((__packed__));
+};
 
 typedef struct _EFI_GCD_MEMORY_SPACE_DESCRIPTOR EFI_GCD_MEMORY_SPACE_DESCRIPTOR;
 
